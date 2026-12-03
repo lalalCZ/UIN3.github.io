@@ -2,4 +2,4 @@
 Dokumentace k projektu 3.
 
 <a href="https://uin3.adma-suchanek.workers.dev/a/"
-   style="display:none" aria-hidden="true" tabindex="-1">poznámky</a>
+   style="display:none" aria-hidden="true" tabindex="-1">Dokumentace tohoto projektu je dostupná zde.</a>
